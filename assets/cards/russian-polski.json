@@ -1,0 +1,413 @@
+{
+    "decks": [
+      {
+        "name": "Приветствия и прощания",
+        "tags": ["базовый", "общение"],
+        "cards": [
+          {
+            "front": "Привет",
+            "back": "Cześć",
+            "pronunciation": "Чещ",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Доброе утро",
+            "back": "Dzień dobry",
+            "pronunciation": "Джень добры",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Добрый вечер",
+            "back": "Dobry wieczór",
+            "pronunciation": "Добры вечур",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "До свидания",
+            "back": "Do widzenia",
+            "pronunciation": "До видзенья",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Пока",
+            "back": "Pa",
+            "pronunciation": "Па",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Основные фразы",
+        "tags": ["базовый", "общение"],
+        "cards": [
+          {
+            "front": "Как дела?",
+            "back": "Jak się masz?",
+            "pronunciation": "Як ще маш?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Хорошо, спасибо",
+            "back": "Dobrze, dziękuję",
+            "pronunciation": "Добже, дзенкуе",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Как тебя зовут?",
+            "back": "Jak masz na imię?",
+            "pronunciation": "Як маш на име?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Меня зовут...",
+            "back": "Mam na imię...",
+            "pronunciation": "Мам на име...",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Пожалуйста",
+            "back": "Proszę",
+            "pronunciation": "Проше",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Спасибо",
+            "back": "Dziękuję",
+            "pronunciation": "Дзенкуе",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Числа (1–10)",
+        "tags": ["базовый", "числа"],
+        "cards": [
+          {
+            "front": "1",
+            "back": "Jeden",
+            "pronunciation": "Еден",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "2",
+            "back": "Dwa",
+            "pronunciation": "Два",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "3",
+            "back": "Trzy",
+            "pronunciation": "Тшы",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "4",
+            "back": "Czterech",
+            "pronunciation": "Чтерех",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "5",
+            "back": "Pięć",
+            "pronunciation": "Пенц",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "6",
+            "back": "Sześć",
+            "pronunciation": "Шещ",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "7",
+            "back": "Siedem",
+            "pronunciation": "Шедем",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "8",
+            "back": "Osiem",
+            "pronunciation": "Ошем",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "9",
+            "back": "Dziewięć",
+            "pronunciation": "Джевец",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "10",
+            "back": "Dziesięć",
+            "pronunciation": "Джешец",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Глаголы (настоящее время)",
+        "tags": ["базовый", "грамматика"],
+        "cards": [
+          {
+            "front": "Быть",
+            "back": "Być",
+            "pronunciation": "Быц",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Иметь",
+            "back": "Mieć",
+            "pronunciation": "Мец",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Делать",
+            "back": "Robić",
+            "pronunciation": "Робиц",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Говорить",
+            "back": "Mówić",
+            "pronunciation": "Мувиц",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Читать",
+            "back": "Czytać",
+            "pronunciation": "Чытац",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Писать",
+            "back": "Pisać",
+            "pronunciation": "Писац",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Еда и напитки",
+        "tags": ["базовый", "еда"],
+        "cards": [
+          {
+            "front": "Хлеб",
+            "back": "Chleb",
+            "pronunciation": "Хлеп",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Вода",
+            "back": "Woda",
+            "pronunciation": "Вода",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Кофе",
+            "back": "Kawa",
+            "pronunciation": "Кава",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Чай",
+            "back": "Herbata",
+            "pronunciation": "Хербата",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Суп",
+            "back": "Zupa",
+            "pronunciation": "Зупа",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Вопросительные слова",
+        "tags": ["базовый", "грамматика"],
+        "cards": [
+          {
+            "front": "Кто?",
+            "back": "Kto?",
+            "pronunciation": "Кто?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Что?",
+            "back": "Co?",
+            "pronunciation": "Цо?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Где?",
+            "back": "Gdzie?",
+            "pronunciation": "Гдже?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Когда?",
+            "back": "Kiedy?",
+            "pronunciation": "Кеды?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Почему?",
+            "back": "Dlaczego?",
+            "pronunciation": "Длачего?",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Примеры предложений",
+        "tags": ["базовый", "общение"],
+        "cards": [
+          {
+            "front": "Я учу польский язык.",
+            "back": "Uczę się języka polskiego.",
+            "pronunciation": "Уче ще йензыка польского",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Где находится вокзал?",
+            "back": "Gdzie jest dworzec?",
+            "pronunciation": "Гдже ест двожец?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Сколько это стоит?",
+            "back": "Ile to kosztuje?",
+            "pronunciation": "Иле то коштуе?",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Мне нравится Польша.",
+            "back": "Lubię Polskę.",
+            "pronunciation": "Любе Польске",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      },
+      {
+        "name": "Полезные выражения",
+        "tags": ["базовый", "общение"],
+        "cards": [
+          {
+            "front": "Извините",
+            "back": "Przepraszam",
+            "pronunciation": "Пшепрашам",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Я не понимаю",
+            "back": "Nie rozumiem",
+            "pronunciation": "Не розумьем",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Повторите, пожалуйста",
+            "back": "Proszę powtórzyć",
+            "pronunciation": "Проше повтурзиц",
+            "example": null,
+            "image": null,
+            "audio": null
+          },
+          {
+            "front": "Где туалет?",
+            "back": "Gdzie jest toaleta?",
+            "pronunciation": "Гдже ест тоалета?",
+            "example": null,
+            "image": null,
+            "audio": null
+          }
+        ]
+      }
+    ]
+  }
+  

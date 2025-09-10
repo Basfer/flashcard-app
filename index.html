@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard Study System</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/dark.css" id="theme">
+</head>
+<body>
+  <header>
+    <h1>Flashcard Study System</h1>
+    <button id="theme-toggle">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <section id="deck-manager">
+      <h2>Мои колоды</h2>
+      <div id="decks-list"></div>
+      <button id="new-deck">Новая колода</button>
+    </section>
+
+    <section id="card-creator">
+      <h2>Создать карточку</h2>
+      <form id="card-form">
+        <input type="text" id="card-front" placeholder="Лицевая сторона (вопрос)" required>
+        <input type="text" id="card-back" placeholder="Оборотная сторона (ответ)" required>
+        <input type="file" id="card-image" accept="image/*">
+        <input type="file" id="card-audio" accept="audio/*">
+        <select id="card-deck" required></select>
+        <input type="text" id="card-tags" placeholder="Теги (через запятую)">
+        <button type="submit">Добавить карточку</button>
+      </form>
+    </section>
+    
+<section id="study-session">
+    <h2>Сессия изучения</h2>
+    <div id="deck-selector">
+      <label for="select-deck">Выберите колоду:</label>
+      <select id="select-deck">
+        <option value="">-- Выберите колоду --</option>
+      </select>
+      <button id="start-study">Начать изучение</button>
+    </div>
+    <div id="flashcard-display" style="display: none;">
+        <div id="study-card-front" class="card-side"></div>
+        <div id="study-card-back" class="card-side" style="display: none;"></div>
+        <button id="flip-card">Перевернуть</button>
+        <div id="confidence-buttons">
+          <button data-confidence="1">1 (Трудно)</button>
+          <button data-confidence="2">2</button>
+          <button data-confidence="3">3</button>
+          <button data-confidence="4">4</button>
+          <button data-confidence="5">5 (Легко)</button>
+        </div>
+        <button id="next-card">Следующая карточка</button>
+      </div>
+    </section>
+  
+
+    <section id="stats-dashboard">
+      <h2>Статистика</h2>
+      <canvas id="progress-chart"></canvas>
+    </section>
+  </main>
+
+  <!-- Подключаем скрипты -->
+  <script src="scripts/deckManager.js"></script>
+  <script src="scripts/spacedRepetition.js"></script>
+  <script src="scripts/stats.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
