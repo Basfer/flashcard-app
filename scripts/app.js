@@ -102,15 +102,21 @@ function startStudySession(deckName) {
   showCard(currentCards[currentCardIndex]);
 }
 
-// Функция для озвучивания текста
-function speakText(text, lang) {
-  if ('speechSynthesis' in window) {
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = lang;
-    console.log("speakText:", text, "(", lang, ")");
-    window.speechSynthesis.speak(utterance);
-  } else {
-    console.error("Web Speech API не поддерживается в этом браузере.");
+// Функция озвучивания текста через Puter.js
+async function speakText(text, lang = "ru-RU") {
+  try {
+    if (!window.puter || !puter.ai || !puter.ai.txt2speech) {
+      console.error("Puter.js не загружен или API недоступно");
+      return;
+    }
+
+    // генерируем речь
+    const audio = await puter.ai.txt2speech(text, lang);
+
+    // воспроизводим
+    await audio.play();
+  } catch (err) {
+    console.error("Ошибка при воспроизведении TTS:", err);
   }
 }
 
