@@ -1,8 +1,8 @@
 {
   "decks": [
     {
-      "name": "Приветствия и прощания",
-      "displayName": "Приветствия и прощания (Французский)",
+      "name": "greetings_farewells",
+      "displayName": "Приветствия и прощания",
       "tags": ["базовый", "общение"],
       "frontLanguage": "ru-RU",
       "backLanguage": "fr-FR",
@@ -40,8 +40,8 @@
       ]
     },
     {
-      "name": "Основные фразы",
-      "displayName": "Основные фразы (Французский)",
+      "name": "basic_phrases",
+      "displayName": "Основные фразы",
       "tags": ["базовый", "общение"],
       "frontLanguage": "ru-RU",
       "backLanguage": "fr-FR",
@@ -75,6 +75,606 @@
           "front": "Спасибо",
           "back": "Merci",
           "pronunciation": "Мерси"
+        },
+        {
+          "front": "Извините",
+          "back": "Pardon",
+          "pronunciation": "Пардон"
+        },
+        {
+          "front": "Да",
+          "back": "Oui",
+          "pronunciation": "Уи"
+        },
+        {
+          "front": "Нет",
+          "back": "Non",
+          "pronunciation": "Нон"
+        }
+      ]
+    },
+    {
+      "name": "numbers",
+      "displayName": "Числа (1-20)",
+      "tags": ["базовый", "числа"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "0",
+          "back": "Zéro",
+          "pronunciation": "Зеро"
+        },
+        {
+          "front": "1",
+          "back": "Un",
+          "pronunciation": "Эн"
+        },
+        {
+          "front": "2",
+          "back": "Deux",
+          "pronunciation": "Дё"
+        },
+        {
+          "front": "3",
+          "back": "Trois",
+          "pronunciation": "Труа"
+        },
+        {
+          "front": "4",
+          "back": "Quatre",
+          "pronunciation": "Катр"
+        },
+        {
+          "front": "5",
+          "back": "Cinq",
+          "pronunciation": "Сенк"
+        },
+        {
+          "front": "6",
+          "back": "Six",
+          "pronunciation": "Си"
+        },
+        {
+          "front": "7",
+          "back": "Sept",
+          "pronunciation": "Сет"
+        },
+        {
+          "front": "8",
+          "back": "Huit",
+          "pronunciation": "Уит"
+        },
+        {
+          "front": "9",
+          "back": "Neuf",
+          "pronunciation": "Нёф"
+        },
+        {
+          "front": "10",
+          "back": "Dix",
+          "pronunciation": "Ди"
+        },
+        {
+          "front": "11",
+          "back": "Onze",
+          "pronunciation": "Онз"
+        },
+        {
+          "front": "12",
+          "back": "Douze",
+          "pronunciation": "Дуз"
+        },
+        {
+          "front": "13",
+          "back": "Treize",
+          "pronunciation": "Трез"
+        },
+        {
+          "front": "14",
+          "back": "Quatorze",
+          "pronunciation": "Каторз"
+        },
+        {
+          "front": "15",
+          "back": "Quinze",
+          "pronunciation": "Кенз"
+        },
+        {
+          "front": "16",
+          "back": "Seize",
+          "pronunciation": "Сез"
+        },
+        {
+          "front": "17",
+          "back": "Dix-sept",
+          "pronunciation": "Дисет"
+        },
+        {
+          "front": "18",
+          "back": "Dix-huit",
+          "pronunciation": "Дизуит"
+        },
+        {
+          "front": "19",
+          "back": "Dix-neuf",
+          "pronunciation": "Дизнёф"
+        },
+        {
+          "front": "20",
+          "back": "Vingt",
+          "pronunciation": "Вен"
+        }
+      ]
+    },
+    {
+      "name": "days_of_week",
+      "displayName": "Дни недели",
+      "tags": ["базовый", "время"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Понедельник",
+          "back": "Lundi",
+          "pronunciation": "Лёнди"
+        },
+        {
+          "front": "Вторник",
+          "back": "Mardi",
+          "pronunciation": "Марди"
+        },
+        {
+          "front": "Среда",
+          "back": "Mercredi",
+          "pronunciation": "Меркрёди"
+        },
+        {
+          "front": "Четверг",
+          "back": "Jeudi",
+          "pronunciation": "Жёди"
+        },
+        {
+          "front": "Пятница",
+          "back": "Vendredi",
+          "pronunciation": "Вондрёди"
+        },
+        {
+          "front": "Суббота",
+          "back": "Samedi",
+          "pronunciation": "Самди"
+        },
+        {
+          "front": "Воскресенье",
+          "back": "Dimanche",
+          "pronunciation": "Диманш"
+        }
+      ]
+    },
+    {
+      "name": "months",
+      "displayName": "Месяцы",
+      "tags": ["базовый", "время"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Январь",
+          "back": "Janvier",
+          "pronunciation": "Жанвье"
+        },
+        {
+          "front": "Февраль",
+          "back": "Février",
+          "pronunciation": "Феврие"
+        },
+        {
+          "front": "Март",
+          "back": "Mars",
+          "pronunciation": "Марс"
+        },
+        {
+          "front": "Апрель",
+          "back": "Avril",
+          "pronunciation": "Авриль"
+        },
+        {
+          "front": "Май",
+          "back": "Mai",
+          "pronunciation": "Мэ"
+        },
+        {
+          "front": "Июнь",
+          "back": "Juin",
+          "pronunciation": "Жуэн"
+        },
+        {
+          "front": "Июль",
+          "back": "Juillet",
+          "pronunciation": "Жуье"
+        },
+        {
+          "front": "Август",
+          "back": "Août",
+          "pronunciation": "Ут"
+        },
+        {
+          "front": "Сентябрь",
+          "back": "Septembre",
+          "pronunciation": "Сетанбр"
+        },
+        {
+          "front": "Октябрь",
+          "back": "Octobre",
+          "pronunciation": "Октобр"
+        },
+        {
+          "front": "Ноябрь",
+          "back": "Novembre",
+          "pronunciation": "Нованбр"
+        },
+        {
+          "front": "Декабрь",
+          "back": "Décembre",
+          "pronunciation": "Десанбр"
+        }
+      ]
+    },
+    {
+      "name": "common_verbs",
+      "displayName": "Основные глаголы",
+      "tags": ["базовый", "грамматика"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Быть",
+          "back": "Être",
+          "pronunciation": "Этр"
+        },
+        {
+          "front": "Иметь",
+          "back": "Avoir",
+          "pronunciation": "Авуар"
+        },
+        {
+          "front": "Делать",
+          "back": "Faire",
+          "pronunciation": "Фер"
+        },
+        {
+          "front": "Говорить",
+          "back": "Parler",
+          "pronunciation": "Парле"
+        },
+        {
+          "front": "Читать",
+          "back": "Lire",
+          "pronunciation": "Лир"
+        },
+        {
+          "front": "Писать",
+          "back": "Écrire",
+          "pronunciation": "Экрир"
+        },
+        {
+          "front": "Идти",
+          "back": "Aller",
+          "pronunciation": "Але"
+        },
+        {
+          "front": "Видеть",
+          "back": "Voir",
+          "pronunciation": "Вуар"
+        },
+        {
+          "front": "Приходить",
+          "back": "Venir",
+          "pronunciation": "Венир"
+        },
+        {
+          "front": "Брать",
+          "back": "Prendre",
+          "pronunciation": "Прандр"
+        }
+      ]
+    },
+    {
+      "name": "food_drinks",
+      "displayName": "Еда и напитки",
+      "tags": ["базовый", "еда"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Хлеб",
+          "back": "Pain",
+          "pronunciation": "Пэн"
+        },
+        {
+          "front": "Вода",
+          "back": "Eau",
+          "pronunciation": "О"
+        },
+        {
+          "front": "Кофе",
+          "back": "Café",
+          "pronunciation": "Кафе"
+        },
+        {
+          "front": "Чай",
+          "back": "Thé",
+          "pronunciation": "Те"
+        },
+        {
+          "front": "Суп",
+          "back": "Soupe",
+          "pronunciation": "Суп"
+        },
+        {
+          "front": "Мясо",
+          "back": "Viande",
+          "pronunciation": "Вьянд"
+        },
+        {
+          "front": "Рыба",
+          "back": "Poisson",
+          "pronunciation": "Пуасон"
+        },
+        {
+          "front": "Овощи",
+          "back": "Légumes",
+          "pronunciation": "Легюм"
+        },
+        {
+          "front": "Фрукты",
+          "back": "Fruits",
+          "pronunciation": "Фрюи"
+        },
+        {
+          "front": "Сыр",
+          "back": "Fromage",
+          "pronunciation": "Фромаж"
+        }
+      ]
+    },
+    {
+      "name": "shopping",
+      "displayName": "Покупки",
+      "tags": ["базовый", "общение"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Сколько это стоит?",
+          "back": "C'est combien?",
+          "pronunciation": "Се комбьен?"
+        },
+        {
+          "front": "Я хочу купить...",
+          "back": "Je voudrais acheter...",
+          "pronunciation": "Жё вудрэ аште..."
+        },
+        {
+          "front": "У вас есть...?",
+          "back": "Avez-vous...?",
+          "pronunciation": "Аве ву..."
+        },
+        {
+          "front": "Где я могу найти...?",
+          "back": "Où puis-je trouver...?",
+          "pronunciation": "У пюиж трове..."
+        },
+        {
+          "front": "Можно оплатить картой?",
+          "back": "Puis-je payer par carte?",
+          "pronunciation": "Пюиж пее пар карт?"
+        },
+        {
+          "front": "Где касса?",
+          "back": "Où est la caisse?",
+          "pronunciation": "У э ла кэс?"
+        }
+      ]
+    },
+    {
+      "name": "travel",
+      "displayName": "Путешествия",
+      "tags": ["базовый", "общение"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Где вокзал?",
+          "back": "Où est la gare?",
+          "pronunciation": "У э ла гар?"
+        },
+        {
+          "front": "Где остановка автобуса?",
+          "back": "Où est l'arrêt de bus?",
+          "pronunciation": "У э ларре дэ бюс?"
+        },
+        {
+          "front": "Сколько стоит билет?",
+          "back": "Quel est le prix du billet?",
+          "pronunciation": "Кель э лё при дю бие?"
+        },
+        {
+          "front": "Где туалет?",
+          "back": "Où sont les toilettes?",
+          "pronunciation": "У сон ле туалет?"
+        },
+        {
+          "front": "Как добраться до...?",
+          "back": "Comment aller à...?",
+          "pronunciation": "Комон але а...?"
+        },
+        {
+          "front": "Где ближайший отель?",
+          "back": "Où est l'hôtel le plus proche?",
+          "pronunciation": "У э лотель лё плю прош?"
+        }
+      ]
+    },
+    {
+      "name": "grammar",
+      "displayName": "Грамматика",
+      "tags": ["базовый", "грамматика"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Я",
+          "back": "Je",
+          "pronunciation": "Жё"
+        },
+        {
+          "front": "Ты",
+          "back": "Tu",
+          "pronunciation": "Тю"
+        },
+        {
+          "front": "Он",
+          "back": "Il",
+          "pronunciation": "Иль"
+        },
+        {
+          "front": "Она",
+          "back": "Elle",
+          "pronunciation": "Эль"
+        },
+        {
+          "front": "Мы",
+          "back": "Nous",
+          "pronunciation": "Ну"
+        },
+        {
+          "front": "Вы (мн. число)",
+          "back": "Vous",
+          "pronunciation": "Ву"
+        },
+        {
+          "front": "Они (муж.)",
+          "back": "Ils",
+          "pronunciation": "Иль"
+        },
+        {
+          "front": "Они (жен.)",
+          "back": "Elles",
+          "pronunciation": "Эль"
+        },
+        {
+          "front": "Артикль мужского рода (the)",
+          "back": "Le",
+          "pronunciation": "Лё"
+        },
+        {
+          "front": "Артикль женского рода (the)",
+          "back": "La",
+          "pronunciation": "Ля"
+        },
+        {
+          "front": "Артикль во множественном числе (the)",
+          "back": "Les",
+          "pronunciation": "Ле"
+        }
+      ]
+    },
+    {
+      "name": "questions",
+      "displayName": "Вопросы",
+      "tags": ["базовый", "грамматика"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Кто?",
+          "back": "Qui?",
+          "pronunciation": "Ки?"
+        },
+        {
+          "front": "Что?",
+          "back": "Quoi?",
+          "pronunciation": "Куа?"
+        },
+        {
+          "front": "Где?",
+          "back": "Où?",
+          "pronunciation": "У?"
+        },
+        {
+          "front": "Когда?",
+          "back": "Quand?",
+          "pronunciation": "Кан?"
+        },
+        {
+          "front": "Почему?",
+          "back": "Pourquoi?",
+          "pronunciation": "Пуркуа?"
+        },
+        {
+          "front": "Как?",
+          "back": "Comment?",
+          "pronunciation": "Комон?"
+        },
+        {
+          "front": "Сколько?",
+          "back": "Combien?",
+          "pronunciation": "Комбьен?"
+        },
+        {
+          "front": "Какой?",
+          "back": "Quel?",
+          "pronunciation": "Кель?"
+        }
+      ]
+    },
+    {
+      "name": "sentences",
+      "displayName": "Предложения",
+      "tags": ["базовый", "общение"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Я учу французский язык.",
+          "back": "J’apprends le français.",
+          "pronunciation": "Жапрен ле франсе."
+        },
+        {
+          "front": "Я не понимаю.",
+          "back": "Je ne comprends pas.",
+          "pronunciation": "Жё нё компран па."
+        },
+        {
+          "front": "Можете повторить, пожалуйста?",
+          "back": "Pourriez-vous répéter, s’il vous plaît?",
+          "pronunciation": "Пурье ву репете, силь ву пле?"
+        },
+        {
+          "front": "Где находится метро?",
+          "back": "Où est le métro?",
+          "pronunciation": "У э лё метро?"
+        },
+        {
+          "front": "Я хочу пить.",
+          "back": "J’ai soif.",
+          "pronunciation": "Жэ суаф."
+        },
+        {
+          "front": "Я хочу есть.",
+          "back": "J’ai faim.",
+          "pronunciation": "Жэ фэн."
+        },
+        {
+          "front": "Сколько времени?",
+          "back": "Quelle heure est-il?",
+          "pronunciation": "Кель ёр этиль?"
+        },
+        {
+          "front": "Мне нравится это.",
+          "back": "J’aime ça.",
+          "pronunciation": "Жэм са."
         }
       ]
     }
