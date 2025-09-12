@@ -22,17 +22,70 @@ const deckManager = {
     if (decks) {
       this.decks = JSON.parse(decks);
     }
+
   }
 };
 
-// Функция для озвучивания текста
-function speakText(text, lang) {
-  if ('speechSynthesis' in window) {
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = lang;
-    window.speechSynthesis.speak(utterance);
-  } else {
-    console.error("Web Speech API не поддерживается в этом браузере.");
+/**
+ * Возвращает имя голоса для указанного языка и пола.
+ * @param {string} lang - Код языка (например, 'ru-RU', 'pl-PL', 'fr-FR').
+ * @param {string} [gender='M'] - Пол ('M' для мужского, 'F' для женского).
+ * @returns {string} - Имя голоса.
+ */
+function getVoice(lang, gender = 'M') {
+  const voices = {
+    'ru-RU': {
+      'M': 'Maxim',
+      'F': 'Tatyana'
+    },
+    'pl-PL': {
+      'M': 'Jacek',
+      'F': 'Ewa'
+    },
+    'fr-FR': {
+      'M': 'Mathieu',
+      'F': 'Léa'
+    }
+  };
+
+  const languageVoices = voices[lang];
+  if (!languageVoices) {
+    console.error(`Голос для языка ${lang} не найден.`);
+    return voices['ru-RU', gender]; // Возвращаем голос по умолчанию
+  }
+
+  const voice = languageVoices[gender];
+  if (!voice) {
+    console.error(`Голос для языка ${lang} и пола ${gender} не найден.`);
+    return voices['ru-RU', gender]; // Возвращаем голос по умолчанию
+  }
+
+  return voice;
+}
+
+/**
+ * Озвучивает текст с использованием Puter.js.
+ * @param {string} text - Текст для озвучивания.
+ * @param {string} lang - Код языка.
+ * @param {string} [gender='M'] - Пол ('M' для мужского, 'F' для женского).
+ */
+async function speakText(text, lang = "ru-RU", gender = 'M') {
+  try {
+    if (!window.puter || !puter.ai || !puter.ai.txt2speech) {
+      console.error("Puter.js не загружен или API недоступно");
+      return;
+    }
+
+    // Получаем имя голоса
+    const voice = getVoice(lang, gender);
+
+    // Генерируем речь
+    const audio = await puter.ai.txt2speech(text, lang, voice);
+
+    // Воспроизводим
+    await audio.play();
+  } catch (err) {
+    console.error("Ошибка при воспроизведении TTS:", err);
   }
 }
 
@@ -57,9 +110,11 @@ async function autoImportCards() {
   for (const file of cardFiles) {
     const jsonData = await loadJSON(file);
     if (jsonData) {
+      console.debug(jsonData)
       importDecksFromJSON(jsonData);
     }
   }
+  console.info("imported " + cardFiles)
 }
 
 // Функция для импорта колод из JSON
@@ -86,7 +141,7 @@ function importDecksFromJSON(jsonData) {
   });
 
   deckManager.saveDecks();
-  console.log("Колоды успешно импортированы:", deckManager.decks);
+  console.log("Decks imported:", deckManager.decks);
 }
 
 // Функция для отображения колод на странице
