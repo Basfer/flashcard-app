@@ -1,8 +1,40 @@
 // Инициализация менеджера колод
-const deckManager = new DeckManager();
-let currentDeck = null;
-let currentCardIndex = 0;
-let currentCards = [];
+const deckManager = {
+  decks: {},
+  addDeck(name, displayName, frontLanguage, backLanguage) {
+    this.decks[name] = {
+      displayName: displayName,
+      frontLanguage: frontLanguage,
+      backLanguage: backLanguage,
+      cards: []
+    };
+  },
+  addCard(deckName, card) {
+    if (this.decks[deckName]) {
+      this.decks[deckName].cards.push(card);
+    }
+  },
+  saveDecks() {
+    localStorage.setItem("decks", JSON.stringify(this.decks));
+  },
+  loadDecks() {
+    const decks = localStorage.getItem("decks");
+    if (decks) {
+      this.decks = JSON.parse(decks);
+    }
+  }
+};
+
+// Функция для озвучивания текста
+function speakText(text, lang) {
+  if ('speechSynthesis' in window) {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = lang;
+    window.speechSynthesis.speak(utterance);
+  } else {
+    console.error("Web Speech API не поддерживается в этом браузере.");
+  }
+}
 
 // Функция для загрузки JSON-файла
 async function loadJSON(filePath) {
@@ -20,7 +52,7 @@ async function loadJSON(filePath) {
 
 // Функция для автоматического импорта всех JSON-файлов из assets/cards
 async function autoImportCards() {
-  const cardFiles = ["assets/cards/russian-polski.json"];
+  const cardFiles = ["assets/cards/french_flashcards.json"];
 
   for (const file of cardFiles) {
     const jsonData = await loadJSON(file);
@@ -37,13 +69,9 @@ function importDecksFromJSON(jsonData) {
     return;
   }
 
-  console.log("Загруженные данные:", jsonData);
-
   jsonData.decks.forEach((deckData) => {
-    const { name, cards, tags } = deckData;
-    if (!deckManager.decks[name]) {
-      deckManager.addDeck(name);
-    }
+    const { name, displayName, frontLanguage, backLanguage, cards, tags } = deckData;
+    deckManager.addDeck(name, displayName, frontLanguage, backLanguage);
 
     cards.forEach((card) => {
       deckManager.addCard(name, {
@@ -57,6 +85,7 @@ function importDecksFromJSON(jsonData) {
     });
   });
 
+  deckManager.saveDecks();
   console.log("Колоды успешно импортированы:", deckManager.decks);
 }
 
@@ -66,8 +95,9 @@ function renderDecks() {
   decksList.innerHTML = "";
 
   for (const deckName in deckManager.decks) {
+    const deck = deckManager.decks[deckName];
     const deckElement = document.createElement("div");
-    deckElement.textContent = deckName;
+    deckElement.textContent = deck.displayName;
     decksList.appendChild(deckElement);
   }
 
@@ -80,18 +110,22 @@ function populateDeckSelector() {
   deckSelector.innerHTML = '<option value="">-- Выберите колоду --</option>';
 
   for (const deckName in deckManager.decks) {
+    const deck = deckManager.decks[deckName];
     const option = document.createElement("option");
     option.value = deckName;
-    option.textContent = deckName;
+    option.textContent = deck.displayName;
     deckSelector.appendChild(option);
   }
 }
 
 // Функция для начала сессии изучения
 function startStudySession(deckName) {
+  const deck = deckManager.decks[deckName];
   currentDeck = deckName;
-  currentCards = deckManager.decks[deckName] ? [...deckManager.decks[deckName]] : [];
+  currentCards = [...deck.cards];
   currentCardIndex = 0;
+  currentFrontLanguage = deck.frontLanguage;
+  currentBackLanguage = deck.backLanguage;
 
   if (currentCards.length === 0) {
     alert("В этой колоде нет карточек!");
@@ -100,24 +134,6 @@ function startStudySession(deckName) {
 
   document.getElementById("flashcard-display").style.display = "block";
   showCard(currentCards[currentCardIndex]);
-}
-
-// Функция озвучивания текста через Puter.js
-async function speakText(text, lang = "ru-RU", voice="Maxim") {
-  try {
-    if (!window.puter || !puter.ai || !puter.ai.txt2speech) {
-      console.error("Puter.js не загружен или API недоступно");
-      return;
-    }
-
-    // генерируем речь
-    const audio = await puter.ai.txt2speech(text, lang, voice);
-
-    // воспроизводим
-    await audio.play();
-  } catch (err) {
-    console.error("Ошибка при воспроизведении TTS:", err);
-  }
 }
 
 // Функция для отображения текущей карточки
@@ -146,8 +162,8 @@ function showCard(card) {
   cardBack.style.display = "none";
 
   // Обработчик клика для озвучивания текста
-  cardFront.onclick = () => speakText(card.front, 'ru-RU', "Maxim");
-  cardBack.onclick = () => speakText(card.back, 'pl-PL', "Jacek");
+  cardFront.onclick = () => speakText(card.front, currentFrontLanguage);
+  cardBack.onclick = () => speakText(card.back, currentBackLanguage);
 
   console.log("Отображаемая карточка:", card);
 }
@@ -166,7 +182,6 @@ function flipCard() {
   }
 }
 
-
 // Функция для перехода к следующей карточке
 function nextCard(confidence) {
   if (currentCardIndex < currentCards.length - 1) {
@@ -180,45 +195,35 @@ function nextCard(confidence) {
 
 // Инициализация приложения
 document.addEventListener("DOMContentLoaded", () => {
+  deckManager.loadDecks();
   autoImportCards().then(() => {
     populateDeckSelector();
     renderDecks();
   });
 
-});
+  // Обработчик для кнопки начала изучения
+  document.getElementById("start-study").addEventListener("click", () => {
+    const deckName = document.getElementById("select-deck").value;
+    if (deckName) {
+      startStudySession(deckName);
+    } else {
+      alert("Пожалуйста, выберите колоду.");
+    }
+  });
 
-// Обработчик для кнопки начала изучения
-document.getElementById("start-study").addEventListener("click", () => {
-  const deckName = document.getElementById("select-deck").value;
-  if (deckName) {
-    startStudySession(deckName);
-  } else {
-    alert("Пожалуйста, выберите колоду.");
-  }
-});
+  // Обработчик для кнопки переворачивания карточки
+  document.getElementById("flip-card").addEventListener("click", flipCard);
 
-// Обработчик для кнопки переворачивания карточки
-document.getElementById("flip-card").addEventListener("click", flipCard);
+  // Обработчики для кнопок уверенности
+  document.querySelectorAll("#confidence-buttons button").forEach(button => {
+    button.addEventListener("click", () => {
+      const confidence = parseInt(button.getAttribute("data-confidence"));
+      nextCard(confidence);
+    });
+  });
 
-// Обработчики для кнопок уверенности
-document.querySelectorAll("#confidence-buttons button").forEach(button => {
-  button.addEventListener("click", () => {
-    const confidence = parseInt(button.getAttribute("data-confidence"));
-    nextCard(confidence);
+  // Обработчик для кнопки следующей карточки
+  document.getElementById("next-card").addEventListener("click", () => {
+    nextCard();
   });
 });
-
-// Обработчик для кнопки следующей карточки
-document.getElementById("next-card").addEventListener("click", () => {
-  nextCard();
-});
-
-const voices = window.speechSynthesis.getVoices();
-console.log(voices);
-
-const polishVoice = voices.find(voice => voice.lang.includes('pl'));
-if (polishVoice) {
-  console.log("Голос для польского найден:", polishVoice.name);
-} else {
-  console.warn("Голос для польского языка не найден.");
-}
