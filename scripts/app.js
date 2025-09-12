@@ -103,7 +103,7 @@ function startStudySession(deckName) {
 }
 
 // Функция озвучивания текста через Puter.js
-async function speakText(text, lang = "ru-RU") {
+async function speakText(text, lang = "ru-RU", voice="Maxim") {
   try {
     if (!window.puter || !puter.ai || !puter.ai.txt2speech) {
       console.error("Puter.js не загружен или API недоступно");
@@ -111,7 +111,7 @@ async function speakText(text, lang = "ru-RU") {
     }
 
     // генерируем речь
-    const audio = await puter.ai.txt2speech(text, lang);
+    const audio = await puter.ai.txt2speech(text, lang, voice);
 
     // воспроизводим
     await audio.play();
@@ -146,8 +146,8 @@ function showCard(card) {
   cardBack.style.display = "none";
 
   // Обработчик клика для озвучивания текста
-  cardFront.onclick = () => speakText(card.front, 'ru-RU');
-  cardBack.onclick = () => speakText(card.back, 'pl-PL');
+  cardFront.onclick = () => speakText(card.front, 'ru-RU', "Maxim");
+  cardBack.onclick = () => speakText(card.back, 'pl-PL', "Jacek");
 
   console.log("Отображаемая карточка:", card);
 }
