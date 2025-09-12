@@ -1,0 +1,82 @@
+{
+  "decks": [
+    {
+      "name": "Приветствия и прощания",
+      "displayName": "Приветствия и прощания (Французский)",
+      "tags": ["базовый", "общение"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Привет",
+          "back": "Bonjour",
+          "pronunciation": "Бонжур"
+        },
+        {
+          "front": "Доброе утро",
+          "back": "Bonjour",
+          "pronunciation": "Бонжур"
+        },
+        {
+          "front": "Добрый день",
+          "back": "Bonjour",
+          "pronunciation": "Бонжур"
+        },
+        {
+          "front": "Добрый вечер",
+          "back": "Bonsoir",
+          "pronunciation": "Бонсуар"
+        },
+        {
+          "front": "До свидания",
+          "back": "Au revoir",
+          "pronunciation": "О ревуар"
+        },
+        {
+          "front": "Пока",
+          "back": "Salut",
+          "pronunciation": "Салю"
+        }
+      ]
+    },
+    {
+      "name": "Основные фразы",
+      "displayName": "Основные фразы (Французский)",
+      "tags": ["базовый", "общение"],
+      "frontLanguage": "ru-RU",
+      "backLanguage": "fr-FR",
+      "cards": [
+        {
+          "front": "Как дела?",
+          "back": "Comment ça va?",
+          "pronunciation": "Комон са ва?"
+        },
+        {
+          "front": "Хорошо, спасибо",
+          "back": "Bien, merci",
+          "pronunciation": "Биен, мерси"
+        },
+        {
+          "front": "Как тебя зовут?",
+          "back": "Comment tu t’appelles?",
+          "pronunciation": "Комон тю тапель?"
+        },
+        {
+          "front": "Меня зовут...",
+          "back": "Je m’appelle...",
+          "pronunciation": "Жё мапель..."
+        },
+        {
+          "front": "Пожалуйста",
+          "back": "S’il vous plaît",
+          "pronunciation": "Силь ву пле"
+        },
+        {
+          "front": "Спасибо",
+          "back": "Merci",
+          "pronunciation": "Мерси"
+        }
+      ]
+    }
+  ]
+}
